@@ -1,3 +1,9 @@
+pgadmin3-lts (20230521) UNRELEASED; urgency=medium
+
+  * Initial rerelease.
+
+ -- Erin of Yukis <erin-dev@ninetailed.ninja>  Thu, 28 Aug 2025 11:59:19 +0200
+
 pgadmin3 (1.6.0-0.beta2.1) experimental; urgency=low
 
   * New upstream release. Beta 2.
