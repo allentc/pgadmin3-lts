@@ -61,7 +61,7 @@
             </object>
           </object>
         </object>
-        <flag>wxTOP|wxBOTTOM|wxLEFT|wxRIGHT|wxEXPAND|wxGROW|wxALIGN_CENTRE</flag>
+        <flag>wxTOP|wxBOTTOM|wxLEFT|wxRIGHT|wxEXPAND|wxEXPAND</flag>
       </object>
       <object class="sizeritem">
         <object class="wxFlexGridSizer">
@@ -91,12 +91,12 @@
               <label>&amp;Cancel</label>
               <pos>146,135d</pos>
             </object>
-            <flag>wxTOP|wxBOTTOM|wxLEFT|wxRIGHT|wxEXPAND|wxGROW|wxALIGN_RIGHT</flag>
+            <flag>wxTOP|wxBOTTOM|wxLEFT|wxRIGHT|wxEXPAND|wxALIGN_RIGHT</flag>
             <border>5</border>
           </object>
           <growablecols>1</growablecols>
         </object>
-        <flag>wxEXPAND|wxGROW</flag>
+        <flag>wxEXPAND|wxEXPAND</flag>
       </object>
       <growablecols>0</growablecols>
       <growablerows>0</growablerows>
